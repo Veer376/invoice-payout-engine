@@ -1,0 +1,16 @@
+# Keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Mac
+.DS_Store
+
+# My own notes
+grill-me.md
+notes.md
