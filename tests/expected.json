@@ -38,20 +38,22 @@
     "why": "Bank account and IFSC differ from vendors.json."
   },
   "07_apex_math_mismatch.json": {
-    "decision": "REJECT",
+    "decision": "ESCALATE_TO_HUMAN",
     "reason_codes": [
       "TOTAL_EXCEEDS_PO",
       "TOTAL_MISMATCH"
     ],
-    "why": "Total says ₹22,700 but items + GST make ₹17,700, which is also the PO total."
+    "why": "Total says ₹22,700 but items + GST make ₹17,700, which is also the PO total.",
+    "change": "28 Dec 2026: was REJECT. It may be a bad scan or a typo, so a person could still say yes. Source: https://studio.appliedai.club/blog/invoice-document-ai#which-failure-can-your-team-absorb"
   },
   "08_apex_qty_overage.txt": {
-    "decision": "REJECT",
+    "decision": "ESCALATE_TO_HUMAN",
     "reason_codes": [
       "QTY_EXCEEDS_PO",
       "TOTAL_EXCEEDS_PO"
     ],
-    "why": "Bills 14 valves, the PO allows 10."
+    "why": "Bills 14 valves, the PO allows 10.",
+    "change": "28 Dec 2026: was REJECT. Somebody may have agreed to the extra valves, so a person could still say yes. Source: https://studio.appliedai.club/blog/ai-invoice-processing#the-exception-taxonomy-and-who-can-close-each-one"
   },
   "09_nexgen_suspended_vendor.txt": {
     "decision": "REJECT",

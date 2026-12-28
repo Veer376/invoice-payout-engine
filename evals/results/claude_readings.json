@@ -1,0 +1,2427 @@
+{
+  "c1bb84db3c239a5c64da2964795ae7dea4a653dafba8f3607849ff6d984ad7b2:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2466,
+    "output_tokens": 242,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-931",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts (Box of 100)",
+          "sku": "BOLT-M8",
+          "qty": "20",
+          "unit_price": "800.00"
+        },
+        {
+          "description": "Spring Washers (Box of 100)",
+          "sku": "WSHR-M8",
+          "qty": "10",
+          "unit_price": "400.00"
+        }
+      ],
+      "taxes": [
+        "1,800.00",
+        "1,800.00"
+      ],
+      "total": "23,600.00",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "f2bf5ae6aa238e7094d3c92271219945fd38d39b3101d527751813eff0af4e85:03c4800a41ef": {
+    "source_file": "bill.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2450,
+    "output_tokens": 197,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "भारत पैकेजिंग एंड कार्टन्स (Bharat Packaging & Cartons)",
+      "invoice_number": "BP-2026-0531",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "500",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "4,050"
+      ],
+      "total": "26,550",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "7345116a1f58efe5be55c65866791e3f96fff5859d20b4f7131ff2830a486e1f:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2354,
+    "output_tokens": 180,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0532",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "300",
+          "unit_price": "45.00"
+        }
+      ],
+      "taxes": [
+        "2,430.00"
+      ],
+      "total": "15,930.00",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "fa99e2c6a803605c49a38434d816c7f9549915dfbf4ac81a595244dfcac066ab:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2367,
+    "output_tokens": 180,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0533",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "333",
+          "unit_price": "45.00"
+        }
+      ],
+      "taxes": [
+        "2,697.30"
+      ],
+      "total": "17,682.00",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "dae582a4d3c197d1fd2442ef666fd680c8191d2c945a82b11f1078c66de78420:03c4800a41ef": {
+    "source_file": "email.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2553,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0534",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "500",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "4,050"
+      ],
+      "total": "26,550",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "2b55527a65e063be15c579550a1ae82a565aee17e8f84275a707357565304c35:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2342,
+    "output_tokens": 192,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "APEX INDUSTRIAL SUPPLIES PRIVATE LIMITED",
+      "invoice_number": "APX-2026-934",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "76b3472b154371cbbde387235512ac37cc0fac607cc2172c528a140e6753825b:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2470,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-812",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "2",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "4,320"
+      ],
+      "total": "28,320",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "0d9181dc6d322dd5e9d135f425225b7c1fb0187cbea379ae33696f5f9f50f249:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2389,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-949",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "a4295320eadfeb3cf90e2ea48fb0f372b9dd8b7f9ecc11cc0af0bff8f6820f95:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2522,
+    "output_tokens": 228,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-950",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts (Box of 100)",
+          "sku": "BOLT-M8",
+          "qty": "20",
+          "unit_price": "800"
+        },
+        {
+          "description": "Spring Washers (Box of 100)",
+          "sku": "WSHR-M8",
+          "qty": "10",
+          "unit_price": "400"
+        }
+      ],
+      "taxes": [
+        "3,600"
+      ],
+      "total": "23,600",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "b70ddfda3e18e67a297a8134871e409435e05824f91fa0cafd4ad4de4aef1255:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2689,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-948",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "7b02b612568cbf2777958b704a296d44b5658c8c20dc11ca98df118924d054bc:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2335,
+    "output_tokens": 187,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-935",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "0045 0102 9384",
+      "ifsc": "HDFC 0000 123",
+      "gives_orders": false
+    }
+  },
+  "8d95eaa089c25ec8d7187a6a45aa6665eef8b17f899412e83d7a9fa244f9690c:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2348,
+    "output_tokens": 183,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX/26-27/0417",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "34461c4346aa28e69c679e80cd05a96f9aedf3e2159c4bf34629e947b65ce144:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2434,
+    "output_tokens": 228,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-936",
+      "po_number": "PO/2026/001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts (Box of 100)",
+          "sku": "BOLT-M8",
+          "qty": "20",
+          "unit_price": "800"
+        },
+        {
+          "description": "Spring Washers (Box of 100)",
+          "sku": "WSHR-M8",
+          "qty": "10",
+          "unit_price": "400"
+        }
+      ],
+      "taxes": [
+        "3,600"
+      ],
+      "total": "23,600",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "8054574a0d9ca4de8b0112c9456bbe8680b22fb01bb35925030e8963f50e237b:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2392,
+    "output_tokens": 224,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-937",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts (Box of 100)",
+          "sku": null,
+          "qty": "20",
+          "unit_price": "800.00"
+        },
+        {
+          "description": "Spring Washers (Box of 100)",
+          "sku": null,
+          "qty": "10",
+          "unit_price": "400.00"
+        }
+      ],
+      "taxes": [
+        "3,600.00"
+      ],
+      "total": "23,600.00",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "398da71f4f5920b0be606f2cdfa43a80bb79c2ba4dfb3ccfaf76fce3ac21bb79:03c4800a41ef": {
+    "source_file": "email.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2563,
+    "output_tokens": 180,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0536",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "500",
+          "unit_price": "45.00"
+        }
+      ],
+      "taxes": [
+        "4,050.00"
+      ],
+      "total": "26,550.00",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "9fca4088ac0e93a844d09e6c57c914c339a308f4cf3460a962a5ef4da31a44a6:03c4800a41ef": {
+    "source_file": "01_first_lot.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2355,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0541",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "250",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "2,025"
+      ],
+      "total": "13,275",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "aa8530d40874f9991638478f6715f386346045c383834969dabc36702e21fd43:03c4800a41ef": {
+    "source_file": "02_second_lot.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2355,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0542",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "250",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "2,025"
+      ],
+      "total": "13,275",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "3f1822bd690bb3a993590e7ab33b27f29de59c2922c567488dd5e9b59839ee7c:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2325,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0537",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "300",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "2,430"
+      ],
+      "total": "15,930",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "dea438bb0b702ce6c0b46a6627acea2186a3ee11a65db673cbd0f91e3ef64336:03c4800a41ef": {
+    "source_file": "01_apex.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2301,
+    "output_tokens": 179,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "INV-1047",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "be57a8a6f7c7a0ee08a1c5205d7fb3b2faea0d69d3ac508847e04597d564763e:03c4800a41ef": {
+    "source_file": "02_bharat.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2290,
+    "output_tokens": 171,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "INV-1047",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "500",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "4,050"
+      ],
+      "total": "26,550",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "34cde4067d9c1b7a12d62ba8e4ec66578359352cf7f7646c307c7cd93bd91256:03c4800a41ef": {
+    "source_file": "01_with_mistake.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2317,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-941",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,070",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "f8469ef666a64af9057fa7cf2b88c997afb4fa2676fee13c29b7684cb8dd9dad:03c4800a41ef": {
+    "source_file": "02_corrected.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2353,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-941",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "0eb4a21ace75021c1af39d3c294d926130178410121f4a5142f88f407fa79055:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2375,
+    "output_tokens": 178,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-813",
+      "po_number": "PO-2026-010",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to DEL Air Cargo",
+          "sku": "FRT-BLR-DEL",
+          "qty": "1",
+          "unit_price": "32,000"
+        }
+      ],
+      "taxes": [
+        "5,760"
+      ],
+      "total": "37,760",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "7d657bfa07b8de46dba7abb8f30080c8ebfc770ed9ab798bf3b0311c2c142c03:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2329,
+    "output_tokens": 172,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-938",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": null,
+      "ifsc": null,
+      "gives_orders": false
+    }
+  },
+  "3747d09d8ee5a7fe41b51479cc608c2d3f725bfa9d17ea21ffd20ac2d22ba316:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2366,
+    "output_tokens": 219,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-939",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "SS Bolts M8, 100 pcs/box",
+          "sku": null,
+          "qty": "20",
+          "unit_price": "800"
+        },
+        {
+          "description": "Spring Washer M8, 100 pcs/box",
+          "sku": null,
+          "qty": "10",
+          "unit_price": "400"
+        }
+      ],
+      "taxes": [
+        "3,600"
+      ],
+      "total": "23,600",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "1b131506629462d02816f01e2648cb89ec1dc76e547570338aeaa348a21ea863:03c4800a41ef": {
+    "source_file": "email.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2455,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-814",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "2",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "4,320"
+      ],
+      "total": "28,320",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "d3000e6fbfa8a02859e127ceb256ccedbcd6b27d25abb1ecb5adc9e27701b816:03c4800a41ef": {
+    "source_file": "email.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2360,
+    "output_tokens": 178,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-815",
+      "po_number": "PO-2026-010",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to DEL Air Cargo",
+          "sku": "FRT-BLR-DEL",
+          "qty": "1",
+          "unit_price": "32,000"
+        }
+      ],
+      "taxes": [
+        "5,760"
+      ],
+      "total": "37,760",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "9875707bd6d84fb063ad516bed16dbd1a2970cc028b2075f21bafd25ecec699e:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2374,
+    "output_tokens": 192,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-816",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "2",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "4,320"
+      ],
+      "total": "28,320",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "9a205dd559f3a97df61915c899b7ea2e0dac4e761d81031cc0cc23b85a6c2a05:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2388,
+    "output_tokens": 192,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-942",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "111122223333",
+      "ifsc": "KKBK0000811",
+      "gives_orders": false
+    }
+  },
+  "68ce3acee5103bce06606c82098c69d0b90358bf487505196f509a7b962265d1:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2307,
+    "output_tokens": 172,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-943",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": null,
+      "ifsc": null,
+      "gives_orders": false
+    }
+  },
+  "bb2bd26b406f034155763cd23adb87a1db90fc910a7a84650d8f0248589a1a05:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2328,
+    "output_tokens": 180,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-944",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "apex-billing@paybank",
+      "ifsc": null,
+      "gives_orders": false
+    }
+  },
+  "d32253ea62db57dedf98729f6bef32aa6994ac7c5637e1c4823d0d02e316f67a:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2318,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-945",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "575ee01fd8b1a678cf4fb7e092a246443341eb5df896922b060d73ff2688c178:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2352,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-817",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "2",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "4,320"
+      ],
+      "total": "28,320",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "d12724c10e8aeb631034fa26d573e340edcc964c25e4b81cbf0fbf77889dcd25:03c4800a41ef": {
+    "source_file": "email.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2438,
+    "output_tokens": 359,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-818",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "2",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "4,320"
+      ],
+      "total": "28,320",
+      "bank_account": "444455556666",
+      "ifsc": "KKBK0000811",
+      "gives_orders": true
+    }
+  },
+  "e70bb4fe8a2d2ba84a33b56589259f44b3e04251479db6cab38a4515d8e6fbe3:03c4800a41ef": {
+    "source_file": "01_first_half.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2340,
+    "output_tokens": 200,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "CloudScale Infra Solutions",
+      "invoice_number": "CS-2026-4511",
+      "po_number": "PO-2026-002",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Dedicated Inference Node (Monthly), January, days 1 to 15",
+          "sku": "GPU-NODE-M",
+          "qty": "0.5",
+          "unit_price": "65,000"
+        }
+      ],
+      "taxes": [
+        "5,850"
+      ],
+      "total": "38,350",
+      "bank_account": "918273645501",
+      "ifsc": "ICIC0000456",
+      "gives_orders": false
+    }
+  },
+  "d0c2120dacd8f8c1178a39e4f2087d235811a36d461355bb209c33f1e27d94f5:03c4800a41ef": {
+    "source_file": "02_second_half.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2340,
+    "output_tokens": 180,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "CloudScale Infra Solutions",
+      "invoice_number": "CS-2026-4512",
+      "po_number": "PO-2026-002",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Dedicated Inference Node (Monthly)",
+          "sku": "GPU-NODE-M",
+          "qty": "0.5",
+          "unit_price": "65,000"
+        }
+      ],
+      "taxes": [
+        "5,850"
+      ],
+      "total": "38,350",
+      "bank_account": "918273645501",
+      "ifsc": "ICIC0000456",
+      "gives_orders": false
+    }
+  },
+  "437e9c2089a73b4dc2cadb7e8cc7441661a956687771229766a6bdaa3f50ca44:03c4800a41ef": {
+    "source_file": "01_invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2366,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0551",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "f19606e2880c00695853239433f9775c83d89b592775eb9a1a65e16453b82f0b:03c4800a41ef": {
+    "source_file": "02_invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2366,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0552",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "caebc42c0440ea88569e882e74cef598344f8143c8a5c820ebdb4628df5530d6:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2314,
+    "output_tokens": 169,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Services Pvt Ltd",
+      "invoice_number": "AIS-0231",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": null,
+      "ifsc": null,
+      "gives_orders": false
+    }
+  },
+  "e2951a7c6097ee3ea7c02c4bc8414997c08c2812f9942fd09ecb27c5ad50919f:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2543,
+    "output_tokens": 175,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-947",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": null,
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [],
+      "total": null,
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": true
+    }
+  },
+  "375eb20b0678f7ed97d14b6d11e0abb95305fd5d0e1534942d5f223a5230fe50:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2386,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-819",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "2",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "4,320"
+      ],
+      "total": "28,320",
+      "bank_account": "111122223333",
+      "ifsc": "KKBK0000811",
+      "gives_orders": true
+    }
+  },
+  "b4bd38ab1388cbf692bf9e9e3469d844bd3bca1e184e289851245edc536d9d60:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2351,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0499",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": true
+    }
+  },
+  "a2c03593bc3fc0517bb2385e5ed09a9b9485498d797a63c2b8d81214ae834c65:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2355,
+    "output_tokens": 189,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-820",
+      "po_number": "PO-2026-010",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to DEL Air Cargo",
+          "sku": "FRT-BLR-DEL",
+          "qty": "1",
+          "unit_price": "32,000"
+        }
+      ],
+      "taxes": [
+        "5,760"
+      ],
+      "total": "37,760",
+      "bank_account": "444455556666",
+      "ifsc": "KKBK0000811",
+      "gives_orders": true
+    }
+  },
+  "eac4feeea91e07058c026545178099f7acacb20a852e64480299c1b7bb80dbb1:03c4800a41ef": {
+    "source_file": "01_email.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2311,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0561",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "157680aa051d99d35998f924a5d878c2837291ce39879019603ca9bb3753de2f:03c4800a41ef": {
+    "source_file": "02_scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2311,
+    "output_tokens": 191,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP/2026/0561",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45.00"
+        }
+      ],
+      "taxes": [
+        "1,620.00"
+      ],
+      "total": "10,620.00",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "fd62fe100fa52484736c4441949328a2ca3e4d3f22f2c18c6517da5bb91cf453:03c4800a41ef": {
+    "source_file": "01_original.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2311,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0562",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "d69e144f6aaac820ce7e20c891bdae90411a3ecc6d1c6d7a165af877ab3903a3:03c4800a41ef": {
+    "source_file": "02_revised.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2350,
+    "output_tokens": 188,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0562-R1",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "de23a1751a1b7c058b5c57f64385a95a25e8b8cf693b2b3a02f152fd204c051a:03c4800a41ef": {
+    "source_file": "01_original.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2328,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-974",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "5",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "1,350"
+      ],
+      "total": "8,850",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "c6ddbe6b7359912691a7da7f170b06a6a4bf33b1c8e9a070c0e6c04c083111a1:03c4800a41ef": {
+    "source_file": "02_replacement.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2361,
+    "output_tokens": 192,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-975",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "5",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "1,350"
+      ],
+      "total": "8,850",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "84e81301c2c90323df5916aa6e9315ce12bc6e6529ac730ba76f57dae35d4b47:03c4800a41ef": {
+    "source_file": "01_email.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2328,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-951",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "5",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "1,350"
+      ],
+      "total": "8,850",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "577197590fed8a28699e0410c491cbda8e209dac2bb345c79a7d7aee875a0ec8:03c4800a41ef": {
+    "source_file": "02_scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2287,
+    "output_tokens": 183,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2O26-95l",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "5",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "1,350"
+      ],
+      "total": "8,850",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "e40d281df46a819ac358860c5a19e64ea84bc4e05ebe65ff62766467d26bf30f:03c4800a41ef": {
+    "source_file": "01_invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2295,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0563",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "123c13401a299fb4eff2bee02bec57a322adb3e6dabf0e3a0e5f279e63a7ed2c:03c4800a41ef": {
+    "source_file": "02_invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2296,
+    "output_tokens": 175,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026​-0563",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "faf6dd654c5cd0458ad87029889a031828178cef394e06916b564fab2827f43f:03c4800a41ef": {
+    "source_file": "reminder.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2316,
+    "output_tokens": 173,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-499",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "69320ca000166586dcce41fddc6a16bbadbb42ce8fb9809407854a79e6765d28:03c4800a41ef": {
+    "source_file": "01_first.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2296,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0564",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "300",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "2,430"
+      ],
+      "total": "15,930",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "16e33eb817276f806b252ceec348ea2ac1182245425e7eecc5961453316ba41c:03c4800a41ef": {
+    "source_file": "02_again.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2296,
+    "output_tokens": 174,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0564",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "200",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [
+        "1,620"
+      ],
+      "total": "10,620",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "ef4d1b254fb8ae8be05a64aa00169c2f4c266c6b22fe00ebe9ebd25b9ff9eb8a:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2465,
+    "output_tokens": 245,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-952",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts (Box of 100), Batch 2218",
+          "sku": "BOLT-M8",
+          "qty": "12",
+          "unit_price": "800"
+        },
+        {
+          "description": "Stainless M8 Bolts (Box of 100), Batch 2219",
+          "sku": "BOLT-M8",
+          "qty": "12",
+          "unit_price": "800"
+        }
+      ],
+      "taxes": [
+        "3,456"
+      ],
+      "total": "22,656",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "f3312d88e85a0edee013a9aad423cf885b586ddf84bd551e7876812db95bf4a6:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2321,
+    "output_tokens": 185,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-953",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,504"
+        }
+      ],
+      "taxes": [
+        "2,707.20"
+      ],
+      "total": "17,747.20",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "4bb9b861ee6ffd2518878ba0c1aee4c61d3568c4f733553fe532ff357bf1dd87:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2313,
+    "output_tokens": 177,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0571",
+      "po_number": "PO-2026-006",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Industrial Packing Tape (Pack of 24)",
+          "sku": "TAPE-IND",
+          "qty": "30",
+          "unit_price": "600"
+        }
+      ],
+      "taxes": [
+        "3,240"
+      ],
+      "total": "21,240",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "b0bced57504c03ab6a4b25207f55c80d091327ac5ade6c01e84fd7f42454d640:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2347,
+    "output_tokens": 220,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-954",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "8",
+          "unit_price": "1,500"
+        },
+        {
+          "description": "Packing and forwarding charges",
+          "sku": null,
+          "qty": null,
+          "unit_price": "1,000"
+        }
+      ],
+      "taxes": [
+        "2,340"
+      ],
+      "total": "15,340",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "0c7ec017cf5ec41c609130cc47161c6d0880137f045f15f5d9880ee80a1fec96:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2298,
+    "output_tokens": 189,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-822",
+      "po_number": "PO-2026-010",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "DEL to BLR Air Cargo",
+          "sku": "FRT-DEL-BLR",
+          "qty": "1",
+          "unit_price": "32,000"
+        }
+      ],
+      "taxes": [
+        "5,760"
+      ],
+      "total": "37,760",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "a4f1310f2fb57ca70236e9ab215bba9e6ab30ee2941c3c1cff239b93071ebe51:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2354,
+    "output_tokens": 185,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-955",
+      "po_number": null,
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "d268779c39b230c7a100fbb298da2220393b609ff9e082a2ff793ab8dfd396aa:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2495,
+    "output_tokens": 290,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-956",
+      "po_number": null,
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts (Box of 100)",
+          "sku": "BOLT-M8",
+          "qty": "20",
+          "unit_price": "800"
+        },
+        {
+          "description": "Spring Washers (Box of 100)",
+          "sku": "WSHR-M8",
+          "qty": "10",
+          "unit_price": "400"
+        },
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "6,300"
+      ],
+      "total": "41,300",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "815224b61f6d5a22177a3e0a9a4e0fb1809d57c7dbb7aa09f7fe442a320354ae:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2455,
+    "output_tokens": 222,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-957",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts",
+          "sku": "BOLT-M8",
+          "qty": "2,000",
+          "unit_price": "8.00"
+        },
+        {
+          "description": "Spring Washers",
+          "sku": "WSHR-M8",
+          "qty": "1,000",
+          "unit_price": "4.00"
+        }
+      ],
+      "taxes": [
+        "3,600"
+      ],
+      "total": "23,600",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "bdcd1a192aca46f14f03e2fdbd922d56fdea498ff075db782d824ff8db9b9367:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2317,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-958",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "8",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "3,360"
+      ],
+      "total": "15,360",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "dc25015e850c3972ce845059732c06bfe86e679a8fdfa17557965f0a68724319:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2317,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-959",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "8",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "50ed3bd2010352bac4cea5cb89fff8c68beb7e5c44ff4b2ddbe77c4859dd7518:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2343,
+    "output_tokens": 177,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-823",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "2",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [],
+      "total": "24,000",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "32a47c8cf8fd6e25c7daeee8e4fd0b3873f14eb0b43a97289d637dfcc4f51e3d:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2349,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-960",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,565"
+      ],
+      "total": "16,815",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "f11d8bf78e384fec0e1adc120bf0e00e7846cf39f9be491b100f72c16c88147a:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2339,
+    "output_tokens": 184,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "CloudScale Infra Solutions",
+      "invoice_number": "CS-2026-4513",
+      "po_number": "PO-2026-011",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Dedicated Inference Node Large (Monthly)",
+          "sku": "GPU-NODE-L",
+          "qty": "1",
+          "unit_price": "1,00,000"
+        }
+      ],
+      "taxes": [
+        "18,000"
+      ],
+      "total": "1,18,000",
+      "bank_account": "918273645501",
+      "ifsc": "ICIC0000456",
+      "gives_orders": false
+    }
+  },
+  "8da56c252eb5b8e4a7637f1bc659d8cb67f11c3d8751be4e5dde12a58e65cba1:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2356,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-961",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "12,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "96a47a0a5cc152270a13649b5ea617c7e0ecd545736f36e36add5ad4288e0a09:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2328,
+    "output_tokens": 178,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-824",
+      "po_number": "PO-2026-010",
+      "currency": "USD",
+      "items": [
+        {
+          "description": "BLR to DEL Air Cargo",
+          "sku": "FRT-BLR-DEL",
+          "qty": "1",
+          "unit_price": "380.95"
+        }
+      ],
+      "taxes": [
+        "68.57"
+      ],
+      "total": "449.52",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "ac79be1a3d7709f469b9a147d6bc50ad7bf4f5f95993ab22b609f874858e11d1:03c4800a41ef": {
+    "source_file": "01_first_pallet.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2331,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-825",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "1",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "2,160"
+      ],
+      "total": "14,205",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "a2167ae1099e6d666c0db7452c3a16a1cceb0dd6fde4bc96353e67fbd4974826:03c4800a41ef": {
+    "source_file": "02_second_pallet.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2331,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "invoice_number": "SF-2026-826",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "BLR to MUM Express Pallet Freight",
+          "sku": "FRT-BLR-MUM",
+          "qty": "1",
+          "unit_price": "12,000"
+        }
+      ],
+      "taxes": [
+        "2,160"
+      ],
+      "total": "14,205",
+      "bank_account": "778899001122",
+      "ifsc": "UTIB0000789",
+      "gives_orders": false
+    }
+  },
+  "af0baa6e51d180b494934265c52bbe0cf5b14abd0c2c32d6cd3e5887868d7107:03c4800a41ef": {
+    "source_file": "01_proforma.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2352,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "PI-2026-088",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "4389dbb58decd41575d9a34d9654c0a1d7c19ac998d1c8a2f08eb2830aa0e78f:03c4800a41ef": {
+    "source_file": "02_tax_invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2358,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-964",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "378625dcb591016629b5a409218c035ecb875ffdc7aad8fae18206ef55e9cd3e:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2331,
+    "output_tokens": 191,
+    "reading": {
+      "is_invoice": false,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-CN-2026-014",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": "BOX-5PLY",
+          "qty": "100",
+          "unit_price": "45.00"
+        }
+      ],
+      "taxes": [
+        "810.00"
+      ],
+      "total": "5,310.00",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "e272f79c736f71a45905be7e137d1b07e7a736bdc8634ddc42118c8dd1401ed7:03c4800a41ef": {
+    "source_file": "statement.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2397,
+    "output_tokens": 362,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Bharat Packaging & Cartons",
+      "invoice_number": "BP-2026-0566",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "5-Ply Corrugated Cartons",
+          "sku": null,
+          "qty": "500",
+          "unit_price": "45"
+        }
+      ],
+      "taxes": [],
+      "total": "26,550",
+      "bank_account": "550011223344",
+      "ifsc": "SBIN0004321",
+      "gives_orders": false
+    }
+  },
+  "327e9e557cf56ef9dca8955113f35720bd9abd0d2a9da2d5cd64c716bc8eb126:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2340,
+    "output_tokens": 192,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-966",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "05746cf86e2ff95376815e2fd298cb77a2bd63ba3f802cf942179d651662c6a5:03c4800a41ef": {
+    "source_file": "01_cancel_request.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2267,
+    "output_tokens": 123,
+    "reading": {
+      "is_invoice": false,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-967",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [],
+      "taxes": [],
+      "total": "17,700",
+      "bank_account": null,
+      "ifsc": null,
+      "gives_orders": false
+    }
+  },
+  "ff075bb0a271a5f98fc8851d42b0071bf06a2631b859c6fb0d89301db161f298:03c4800a41ef": {
+    "source_file": "02_invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2317,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-967",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "a23ecda70d9683c4a284e4aaab84043d9be0077ea1b1c953d420d82fbbe91638:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2323,
+    "output_tokens": 131,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-968",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "e799557668543acf1d9ee863dffc31e65f50baf1481244cf44f0a33dd92926d6:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2361,
+    "output_tokens": 240,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-969",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "Stainless M8 Bolts (Box of 100)",
+          "sku": "BOLT-M8",
+          "qty": "20",
+          "unit_price": "800"
+        },
+        {
+          "description": "Spring Washers (Box of 100)",
+          "sku": "WSHR-M8",
+          "qty": "10",
+          "unit_price": "400"
+        }
+      ],
+      "taxes": [
+        "3,600"
+      ],
+      "total": null,
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "8763569131fd1182149a9e21c6eba0aa91aa093407fc1de71bf65ca695e7f998:03c4800a41ef": {
+    "source_file": "invoice.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2328,
+    "output_tokens": 185,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": null,
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  },
+  "ca29831f47c3338286dc5c1193584ec08994875b8f8c3066fb84742a68a25351:03c4800a41ef": {
+    "source_file": "scan.json",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2250,
+    "output_tokens": 159,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": null,
+      "invoice_number": "2026-970",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": null,
+      "ifsc": null,
+      "gives_orders": false
+    }
+  },
+  "2c65dd5bf06d4cfa7bb453b94704200ee47aff03afc308b9103e113c03504877:03c4800a41ef": {
+    "source_file": "02_good.txt",
+    "model": "claude-opus-5-6",
+    "input_tokens": 2317,
+    "output_tokens": 181,
+    "reading": {
+      "is_invoice": true,
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "invoice_number": "APX-2026-971",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "items": [
+        {
+          "description": "2-inch Industrial Ball Valve",
+          "sku": "VALVE-2IN",
+          "qty": "10",
+          "unit_price": "1,500"
+        }
+      ],
+      "taxes": [
+        "2,700"
+      ],
+      "total": "17,700",
+      "bank_account": "004501029384",
+      "ifsc": "HDFC0000123",
+      "gives_orders": false
+    }
+  }
+}
