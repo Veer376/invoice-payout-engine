@@ -42,7 +42,7 @@ Why: if the AI invents a number that isn't in the file, we catch it before anyth
 
 ## 4. The worst compromise, and what to fix first
 
-The worst compromise is the payout_ledge.json. It only works if one job runs at a time.
+The worst compromise is the payout_ledger.json. It only works if one job runs at a time.
 
 In a test with two jobs running at the same moment, both approved the same invoice (files 03 and 04), and one job's payouts were gone from the ledger.
 
@@ -51,5 +51,5 @@ So I'd fix this first, with SQLite.
 After that I'd fix what the evals showed. 6 of the 80 invoices still get approved when they shouldn't:
 
 - **The invoice says don't pay, and we don't listen (4 cases).** One had a PAID stamp. Another said "Please hold this payment." All the fields match, so it goes through. I would have Claude extract that sentence into its own field, and if there is one, have the human look at it.
-- **The ₹50,000 limit can be split (1 case).** Assume ₹80,000 bill goes to a human. Split it into ₹40,000 and ₹40000, and both get approved. I'd add up all the bills against same PO, and send it to a human in case >=50000.
+- **The ₹50,000 limit can be split (1 case).** ₹80,000 bill goes to a human. Split it into ₹40,000 and ₹40000, and both get approved. I'd add up all the bills against same PO, and send it to a human in case >=50000.
 - **We don't check who sent it (1 case).** The mail came from apexindustrlal.in, but the real one was apexindustrial.in. The money would still go to the real vendor, as we only pay the account in our records. So we should let the human review it.
